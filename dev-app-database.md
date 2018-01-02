@@ -2,7 +2,7 @@
 
 Die innerhalb der App verwendete Datenbank beruht auf dem ROOM-Framework von Android. Es handelt sich dabei um eine gemanagte Datenbank, bei der der Entwickler sicht nicht um die Wartung und Generierung der Datenbank kümmern muss.
 
-In der vorliegenden App sind die wichtigen Datenbankklassen in den Paketen **data** und **viewmodels** hinterlegt.
+In der vorliegenden App sind die wichtigen Datenbankklassen in den Paketen **data** und **viewmodels** hinterlegt. Details zum Aufbau der Room Datenbank folgen in einem andern Artikel.
 
 Im Pakt **data** befindet sich die beiden Datenklassen EquipmentItem (Ausrüstungsgegenstände) und TrayItem (Geräteräume). Diese stellen zum einen als Datenklasse einen Datentyp zum Handling der Items und Trays innerhalb der App und zum Anderen die Definition für die Datenbank. 
 
@@ -29,3 +29,5 @@ Ein Trayitem besteht aus den folgenden Feldern
 * name, String, Bezeichnung des Geräteraums
 * description, String, eine ausführliche Beschreibung zum Geräteraum
 * position, String, Position des Geräteraums im Fahrzeug
+
+Zur Darstellung der beiden Datentypen in den Listviews ist jeweils ein passender Adapter im Paket **dataStructure** hinterlegt.
