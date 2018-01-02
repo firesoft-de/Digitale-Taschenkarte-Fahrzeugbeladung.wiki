@@ -6,7 +6,6 @@ Nutzer-Themen:
 
 Entwickler-Themen
 * [[Aufbau der App|dev-app]]
-* [[Datentypen in der App|dev-app-data]]
 * [[App-Datenbank|dev-app-database]]
 * [[Serverskripte|dev-server-scripts]]
 * [[Server Datenbank|dev-server-database]]
