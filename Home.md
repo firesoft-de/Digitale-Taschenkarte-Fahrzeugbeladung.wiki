@@ -3,7 +3,7 @@
 Willkommen im Projektwiki.
 
 Nutzer-Themen:
-* [[Die App nutzen|app-nutzen]]
+* [[Die App nutzen|Anleitung:-Die App-nutzen]]
 * [[Den Server einrichten|server-nutzen]]
 
 Entwickler-Themen
