@@ -1,4 +1,3 @@
-## Die App nutzen
 Nach der Installation der App muss zunächst die Datenbank geladen werden. Dies kann über das Optionsmenü im Eintrag "Datenbank importieren" erreicht werden. 
 
 In das neu angezeigt Fenster "Datenimport" muss in das Textfeld die Serverurl eingegeben und anschließend der darunterliegende Button gedrückt werden. 
