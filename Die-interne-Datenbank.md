@@ -1,5 +1,3 @@
-## Die interne Datenbank
-
 Die innerhalb der App verwendete Datenbank beruht auf dem ROOM-Framework von Android. Es handelt sich dabei um eine gemanagte Datenbank, bei der der Entwickler sicht nicht um die Wartung und Generierung der Datenbank kümmern muss.
 
 In der vorliegenden App sind die wichtigen Datenbankklassen in den Paketen **data** und **viewmodels** hinterlegt. Details zum Aufbau der Room Datenbank folgen in einem andern Artikel.
