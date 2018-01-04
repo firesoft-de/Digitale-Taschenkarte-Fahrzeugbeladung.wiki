@@ -1,5 +1,3 @@
-## Die Serverskripte
-
 Die Serverlogik basiert auf zwei PHP-Skripten. Eins zum Auslesen der aktuellen Datenbankversion auf dem Server und eines zum Ausgeben des Datenbankinhalts.
 
 
