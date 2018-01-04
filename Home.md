@@ -9,5 +9,5 @@ Nutzer-Themen:
 Entwickler-Themen
 * [[Aufbau der App|dev-app]]
 * [[App-Datenbank|Die-interne-Datenbank]]
-* [[Serverskripte|dev-server-scripts]]
+* [[Serverskripte|Die-Serverskripte]]
 * [[Server Datenbank|dev-server-database]]
