@@ -28,3 +28,17 @@ Mittels Inkscape werden die Markierungsbereiche erstellt und die Koordinaten erm
 Die einzelnen Schritte werden nachfolgend beschrieben.
 
 ### 1. Grundbild in Inkscape importieren
+
+Zuerst muss über Datei-Dokumenteinstellungen die Anzeigeeinheit (oben rechts) auf Pixel (px) gestellt werden. Dann wird das Bild in Inkscape importiert (bspw. per Drag&Drop). Anschließend muss das Bild auf den Koordinatenursprung gesetzt werden. Dazu wird das Bild markiert und dann über die Menüleiste die Positionskoordinaten auf null gestellt (siehe Abbildung).
+
+<img src="https://raw.githubusercontent.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/dev/doc/wiki/Abb_Markierungsbereich_2.PNG" width="1200">
+
+### 2. Markierungsbereiche festlegen
+
+Als nächstes erstellen wir eine neue Ebene (rechte Menüleiste). Diese Ebene wird durch markieren aktiv und alle weitere neue Elemente werden auf diese Ebene gezeichnet. Mittels des Rechtecktools in der linken Menüleiste werden nun die Markierungsbereiche in das Bild gezeichnet. Da Kommawerte durch die App momentan nicht verarbeitet werden können, müssen die Werte nun begradigt werden. Dazu werden nacheinander alle Rechtecke ausgewählt und über die obere Menüleiste die vier Werte X, Y, B und H geändert. Dabei muss beachtet werden, dass im rechten Dropdown-Menü "px" angezeigt wird. Wenn gewünscht können nun noch Zahlen zur Identifizierung der einzelnen Bereiche gesetzt werden. Diese erleichtern das Zuordnen der Markierungsbereiche zu den Items erheblich.
+
+<img src="https://raw.githubusercontent.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/dev/doc/wiki/Abb_Markierungsbereich_3.PNG" width="1200">
+
+### 3. Auswerten der Daten
+
+Nun werden nacheinander alle Rechtecke ausgewählt und die angezeigten Daten für X, Y, B und H in die Excel Datei geschrieben ([Excel Tool](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/blob/dev/server/tools/Inkscape-Android.xlsx)). Sobald alle Werte eingetragen sind, muss eventuell noch die Anzahl der für den Gesamtstring ausgewerteten Zeilen angepasst werden und dann kann der String in die Tabelle übernommen werden.
