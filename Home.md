@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/dev/doc/symbol/Funktionsgrafik%204096.png" width="500">
+<img src="https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/blob/master/doc/symbol/Funktionsgrafik.png" width="500">
 
 Willkommen im Projektwiki.
 
