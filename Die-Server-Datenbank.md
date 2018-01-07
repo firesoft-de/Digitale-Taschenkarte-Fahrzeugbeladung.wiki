@@ -32,7 +32,7 @@ Die Tabelle besteht aus folgenden Spalten
 * version - Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört
 
 Die Markierungspositionen werden nach folgendem Muster angelegt:
-0:27-269-188-415
+`0:27-269-188-415`
 
 * 0 - stellt dabei die ID des Markierungsfeldes dar
 * 27 - ist der Abstand zwischen linkem Bildrand und der linken Seite des Markierungsrechteck in Pixel
