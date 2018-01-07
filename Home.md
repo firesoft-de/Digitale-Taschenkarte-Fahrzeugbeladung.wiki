@@ -2,11 +2,16 @@
 
 Willkommen im Projektwiki.
 
-Nutzer-Themen:
+### Nutzer-Themen
 * [[Die App nutzen|Anleitung:-Die App-nutzen]]
 * [[Den Server einrichten|Anleitung:-Den-Server-einrichten]]
 
-Entwickler-Themen
+### Admin-Themen
+* [[Den Server einrichten|Anleitung:-Den-Server-einrichten]]
+* [[Daten importieren|Anleitung:-Daten-importieren]]
+* [[Markierungsbereiche festlegen|Anleitung:-Die-Markierungspositionen-erstellen]]
+
+### Entwickler-Themen
 * [[Aufbau der App|dev-app]]
 * [[App-Datenbank|Die-interne-Datenbank]]
 * [[Serverskripte|Die-Serverskripte]]
