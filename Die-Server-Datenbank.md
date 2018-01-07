@@ -40,7 +40,7 @@ Die Markierungspositionen werden nach folgendem Muster angelegt:
 * 188 - ist der Abstand zwischen linkem Bildrand und der rechten Seite des Markierungsrechteck in Pixel
 * 415 - ist der Abstand zwischen oberen Bildrand und der unteren Seite des  Markierungsrechteck in Pixel
 
-Genauere Informationen zur Erstellung der Positionen gibt es hier: * [[Anleitung: Die Markierungspositionen erstellen|Anleitung:-Die-Markierungspositionen-erstellen]]
+Genauere Informationen zur Erstellung der Positionen gibt es hier: [[Anleitung: Die Markierungspositionen erstellen|Anleitung:-Die-Markierungspositionen-erstellen]]
 
 
 ## Die PositionImage-Tabelle
