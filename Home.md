@@ -4,7 +4,6 @@ Willkommen im Projektwiki.
 
 ### Nutzer-Themen
 * [[Die App nutzen|Anleitung:-Die App-nutzen]]
-* [[Den Server einrichten|Anleitung:-Den-Server-einrichten]]
 
 ### Admin-Themen
 * [[Den Server einrichten|Anleitung:-Den-Server-einrichten]]
