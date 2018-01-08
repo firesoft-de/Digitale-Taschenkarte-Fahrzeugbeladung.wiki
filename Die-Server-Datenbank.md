@@ -6,6 +6,8 @@ Sie besteht im Kern aus drei Tabellen. Jeweils eine um die Ausrüstungsgegenstä
 
 Jede Datenbank enthält min. eine Spalte "version". In dieser wird die Version des Eintrages hinterlegt. Der Vorteil an dieser Methode ist, dass durch die Serverskripte immer nur die Einträge an den Client ausgeliefert werden die dieser auch benötigt. Es kann also Traffic auf Server und Client Seite gespart werden.
 
+Die leeren Datenbanken sind im .sql Format im Ordner server/tools in diesem Repo gespeichert. Sie können per Import schnell geladen werden.
+
 
 ## Die Equipment-Tabelle
 
