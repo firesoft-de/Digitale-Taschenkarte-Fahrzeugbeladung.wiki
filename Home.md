@@ -1,6 +1,6 @@
 <img src="https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/blob/master/doc/symbol/Funktionsgrafik.png" width="500">
 
-Willkommen im Projektwiki.
+Willkommen im Projektwiki. Hier werden hoffentlich alle Fragen beantwortet. Falls dennoch welche offen bleiben sollten, kannst du dich mittels Fehlermeldung melden. Dann werde ich mich hoffentlich melden :)
 
 ### Nutzer-Themen
 * [[Die App nutzen|Anleitung:-Die App-nutzen]]
