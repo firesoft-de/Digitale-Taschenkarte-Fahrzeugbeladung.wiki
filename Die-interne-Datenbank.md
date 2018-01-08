@@ -29,3 +29,7 @@ Ein Trayitem besteht aus den folgenden Feldern
 * position, String, Position des Geräteraums im Fahrzeug
 
 Zur Darstellung der beiden Datentypen in den Listviews ist jeweils ein passender Adapter im Paket **dataStructure** hinterlegt.
+
+### Aufbau der ImagItem-Klasse
+
+Hier fehlt noch was zur ImageItem Struktur. Hoffentlich kommt bald jemand vorbei und bearbeitet das :/
