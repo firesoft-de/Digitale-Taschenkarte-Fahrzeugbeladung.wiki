@@ -28,11 +28,27 @@ In der Datei access.txt werden nun die Zugangsdaten zur Datenbank eingetragen. D
 
 Die Datenbank lässt sich am Einfachsten via phpmyadmin einrichten. Dabei handelt es sich um ein Webfrontend, welches ebenfalls durch die meisten Hoster bereitgestellt wird. Wie ihr dieses öffnet, erfahrt ihr von eurem Anbieter.
 
-In der Datenbank werden drei Tabellen benötigt. Diese heißen "equipment", "positionimage" und "tray". 
+In der Datenbank werden drei Tabellen benötigt. Diese heißen "equipment", "positionimage" und "tray". Wie diese aufgebaut sind ist in diesem Artikel beschrieben: [[Server Datenbank|Die-Server-Datenbank]]. 
 
+Zum schnellen Import sind die leeren Datenbanken im Ordner /server/tools im .sql Format hinterlegt. Diese Dateien können in phpmyadmin im Import Reiter geladen werden. Die benötigten Tabellen werden dann automatisch erstellt.
+
+## Die Datenbank füllen
+
+Um der Datenbank Leben einzuhauchen, werden Daten über die Gerätefächer, die Bilder und die Ausrüstungsgegenstände benötigt. Das anlegen der Daten geht am leichtesten mittels Excel (oder dem Tabellenprogramm deines Vertrauens). Auch hierfür ist eine Vorlage im Ordner /server/tools zu finden. 
+
+Um die Daten von Excel in die SQL Datenbank zu bringen, wird über "Speicher unter" die Exceltabelle als "csv (Trennzeichen-getrennt)" exportiert.
+
+Wenn innerhalb der App in einem der Felder ein " verwendet werden soll, so muss dieses in Excel mittels \ (also zusammengefasst \") escaped werden. Es wird ansonsten Appintern als Steuerzeichen interpretiert. Excel stellt sich allerdings etwas ungeschickt beim Speichern dieser Zeichen in CSV Dateien an. Daher muss die Datei nochmal per Editor geöffnet werden und mittels STRG+H die folgenden Pattern durchgespielt werden:
+* Original \""" ersetzen mit \"
+* Original \"" ersetzen mit \"
+* Original ;" ersetzen mit ;
+
+Sobald das geschafft ist, wird die Datei wieder gespeichert. **Dabei ist es sehr wichtig, dass diese im UTF-8 Format gespeichert wird.** Dies kann über den "Speichern unter" Dialog im Feld "Codierung" eingestellt werden. 
+
+Die so erstellt Datei kann dann in der entsprechenden Tabelle der SQL Datenbank mittels des Reiters "Importieren" geladen werden. Die Datei wird mittels "Durchsuchen" Button ausgewählt. Habt ihr in eurer Exceltabelle die oberste Zeile (die Spaltenbezeichnungen) mitexportiert, so müsst ihr bei "Teilweise Import" eine 1 einstellen. Als Format wird "CSV mit LOAD DATA" eingestellt und nun müssen noch die beiden darunterliegenden Textfeldern "Spalten eingeschlossen von:" und "Spalten escaped mit:" überschrieben werden. Dieses Felder müssen leer sein. Abschließend wird mit OK bestätigt und nun sollte das Frontend die Daten importieren. Falls euch nur grüne Flächen angezeigt werden ist alles ok. Falls eine rote Fläche auftaucht ist wahrscheinlich etwas schiefgelaufen.
+
+## Abschließender Hinweis
+
+Zwar werden keine sensiblen Daten zwischen Server und Client ausgetauscht.
 
 * HTTPS-Verbindung!
-* SQL Tabellen mit Konstruktionsstrings
-* Skripte einfügen
-* HTACCESS
-* Passwörter in config/access.txt
