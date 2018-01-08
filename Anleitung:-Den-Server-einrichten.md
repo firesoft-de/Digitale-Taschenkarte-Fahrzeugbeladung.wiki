@@ -47,8 +47,12 @@ Sobald das geschafft ist, wird die Datei wieder gespeichert. **Dabei ist es sehr
 
 Die so erstellt Datei kann dann in der entsprechenden Tabelle der SQL Datenbank mittels des Reiters "Importieren" geladen werden. Die Datei wird mittels "Durchsuchen" Button ausgewählt. Habt ihr in eurer Exceltabelle die oberste Zeile (die Spaltenbezeichnungen) mitexportiert, so müsst ihr bei "Teilweise Import" eine 1 einstellen. Als Format wird "CSV mit LOAD DATA" eingestellt und nun müssen noch die beiden darunterliegenden Textfeldern "Spalten eingeschlossen von:" und "Spalten escaped mit:" überschrieben werden. Dieses Felder müssen leer sein. Abschließend wird mit OK bestätigt und nun sollte das Frontend die Daten importieren. Falls euch nur grüne Flächen angezeigt werden ist alles ok. Falls eine rote Fläche auftaucht ist wahrscheinlich etwas schiefgelaufen.
 
+## Fertig
+
+Die Servereinrichtung ist damit abgeschlossen. Als Server-URL innerhalb der App verwendet ihr nun eure Domain gefolgt von dem Pfad des Unterordners in dem die Skriptdatei aus dem Repo liegen. Also bspw.: http://example.com/skriptordner. **Zu beachten ist, dass bitte kein abschließender Slash (/) verwendet wird.**
+
 ## Abschließender Hinweis
 
-Zwar werden keine sensiblen Daten zwischen Server und Client ausgetauscht.
+Zwar werden keine sensiblen Daten zwischen Server und Client ausgetauscht, es ist aber dennoch sinnvoll eine gesicherte Verbindung mittels HTTPS einzurichten, zumal in fast allen modernen Hostingpaketen ein SSL Zertifiakt enthalten ist. Wie die Einrichtung geht, erklärt euch euer Anbieter.
 
-* HTTPS-Verbindung!
+Innerhalb der App müsst ihr statt http://example.com/skriptordner ein https:// voranstellen. Die App wird dann versuchen eine sichere Verbindung herzustellen und falls dies nicht möglich ist, als Rückfallebene eine normale HTTP-Verbindung aufbauen.
