@@ -49,7 +49,7 @@ Genauere Informationen zur Erstellung der Positionen gibt es hier:
 
 ## Die PositionImage-Tabelle
 
-In dieser Tabelle werden Pfadangaben zu den Positionsbildern hinterlegt. Momentan ist vorgesehen die Bilder als .jpg zu hinterlegen. **Es muss zu jedem Element der Tray Tabelle ein passendes Element in der PositionImage Tabelle existieren!**
+In dieser Tabelle werden Pfadangaben zu den Positionsbildern hinterlegt. Momentan ist vorgesehen die Bilder als .jpg zu hinterlegen. **Es muss zu jedem Element der Tray Tabelle ein passendes Element in der PositionImage Tabelle existieren!** Ein Bild muss aber nicht zwangsläufig hinterlegt werden (siehe Artikel [Die Datenbank managen](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/wiki/Die-Datenbank-managen#eintr%C3%A4ge-ohne-position-und-trays-ohne-positionsbild-definieren))
 
 * id - ist zum einen die Kennung des Eintrags und zum anderen der Dateiname des Bildes
 * path - Der Ordnerpfad an dem das Bild hinterlegt ist
