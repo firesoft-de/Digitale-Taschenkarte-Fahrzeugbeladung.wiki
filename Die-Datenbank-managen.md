@@ -13,4 +13,4 @@ Der Schlüssel ist in /data/DatabaseDAO.java definiert.
 
 Für den Fall, dass für Items keine Position auf dem Positionsbild angezeigt werden soll, kann in der Tabelle "equipment" in der Spalte "positionID" eine -1 hinterlegt werden.
 
-Für den Fall das bei einem Trays kein Positionsbild hinterlegt werden soll, kann äquivalent in der Tabelle "positionimage" in der Spalte "path" eine -1 hinterlegt werden.
+Für den Fall das bei einem Trays kein Positionsbild hinterlegt werden soll, kann äquivalent in der Tabelle "positionimage" in der Spalte "path" eine -1 hinterlegt werden. Es muss aber unbedingt für jedes Tray ein passendes Element in der positionimage Tabelle existieren.
