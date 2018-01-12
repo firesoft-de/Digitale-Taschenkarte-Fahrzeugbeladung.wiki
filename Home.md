@@ -16,3 +16,4 @@ Willkommen im Projektwiki. Hier werden hoffentlich alle Fragen beantwortet. Fall
 * [[App-Datenbank|Die-interne-Datenbank]]
 * [[Serverskripte|Die-Serverskripte]]
 * [[Server Datenbank|Die-Server-Datenbank]]
+* [[MultiGroup Konzept|Konzept-zum-MultiGroup-Feature]]
