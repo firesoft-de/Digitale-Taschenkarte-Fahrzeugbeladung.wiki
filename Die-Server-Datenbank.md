@@ -49,7 +49,7 @@ Genauere Informationen zur Erstellung der Positionen gibt es hier:
 
 ## Die PositionImage-Tabelle
 
-In dieser Tabelle werden Pfadangaben zu den Positionsbildern hinterlegt. Momentan ist vorgesehen die Bilder als .jpg zu hinterlegen.
+In dieser Tabelle werden Pfadangaben zu den Positionsbildern hinterlegt. Momentan ist vorgesehen die Bilder als .jpg zu hinterlegen. **Es muss zu jedem Element der Tray Tabelle ein passendes Element in der PositionImage Tabelle existieren!**
 
 * id - ist zum einen die Kennung des Eintrags und zum anderen der Dateiname des Bildes
 * path - Der Ordnerpfad an dem das Bild hinterlegt ist
