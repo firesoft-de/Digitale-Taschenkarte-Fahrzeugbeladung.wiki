@@ -7,3 +7,10 @@ Es ist momentan nicht möglich einen Eintrag aus der Datenbank des Benutzers zu 
 Es besteht aber die Möglichkeit Einträge vor dem Benutzer zu verbergen. Dazu wird in der Tabellenspalte "name" der Schlüssel "#X#x#X#" vor oder hinter den Namen gestellt. Der Schlüssel muss dabei mit einem Leerzeichen vom eigentlichen Namen getrennt werden.
 
 Der Schlüssel ist in /data/DatabaseDAO.java definiert.
+
+
+### Einträge ohne Position und Trays ohne Positionsbild definieren
+
+Für den Fall, dass für Items keine Position auf dem Positionsbild angezeigt werden soll, kann in der Tabelle "equipment" in der Spalte "positionID" eine -1 hinterlegt werden.
+
+Für den Fall das bei einem Trays kein Positionsbild hinterlegt werden soll, kann äquivalent in der Tabelle "positionimage" in der Spalte "path" eine -1 hinterlegt werden.
