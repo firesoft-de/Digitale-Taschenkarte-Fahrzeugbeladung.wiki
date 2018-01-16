@@ -8,13 +8,34 @@ Das Skript ließt eine Textdatei mit der aktuellen Versionsnummer aus. Theoretis
 
 ### Das Datenbankskript
 
-Dieses Skript ist etwas aufwendiger gestaltet. Es erwartet zwei Paramter als Eingabe. Dies sind die Datenbankversion des Aufrufers (**dbVersion**) und die Tabelle welche abgefragt wird (**db_table**). Als Antwort liefer das Skript die Datenbankeinträge welche zwischen der Anwenderversion und der Serverversion liegen. 
+Dieses Skript ist etwas aufwendiger gestaltet. 
 
-Beispielsweise besitzt der Anwender die Datenbankversion 3 und der Server die Version 6. Vom Server erhält der Anwender nun eine Antwort mit allen Einträgen, welche die Versionsnummern 4, 5 und 6 tragen.
+Als Eingabeparameter stehen folgende Variablen zur Verfügung
+* dbversion - nimmt die Datenbankversion des Clients entgegen
+* dbtable - erwartet die abzufragende Tabelle
+* groups - welche Gruppen durch den Server zurückgeliefert werden sollen
+* loadfullgroup - ein boolscher Wert
+* fullgroups
 
-Die Antwort ist als JSON kodiert. Als Rootnode wird "OUTPUT" verwendet. Die Einträge sind dann als Array in diesem Knoten eingebunden.
+Durch das Skript werden zwei voneinander unabhängige Funktionen zum Ausliefern der Datenbankeinträge bereitgestellt. Zunächst besteht die Möglichkeit nur die geänderten Datenbankeinträge zu bestimmten Gruppen abzurufen. Ein Beispielhafter Aufruf wäre dann:
 
-Die für die Datenbankabfrage erforderlichen Logindaten werden in einer seperaten Datei gespeichert. Auch hier ist die Vorliebe des Serveradmins gefragt.
+`getDatabase.php?dbversion=1&dbtable=equipment&groups=Gruppe1_Gruppe2`
+
+Durch den Server werden dann alle Datenbankeinträge in der Tabelle equipment mit der Markierkung der Gruppen 1 und 2 zwischen Version 2 und der aktuellen Serverversion ausgeliefert.
+
+Zu einem Spezialfall kommt es nun, wenn ein Benutzer mit höherer Datenbankversion eine Gruppe bspw. Gruppe 3 abonniert. Der Aufruf wäre dann:
+
+`getDatabase.php?dbversion=1&dbtable=equipment&groups=Gruppe1_Gruppe2_Gruppe3`
+
+Mit der gerade beschriebenen Funktionalität würde der Server nun aber nicht diejenigen Einträge ausgegeben, welche die Versionsnummer 0 tragen. Diese Problemstellung wird durch die zweite Funktion des Skriptes bewältigt. Der dementsprechende Aufruf wäre dann:
+
+`getDatabase.php?dbversion=1&dbtable=equipment&groups=Gruppe1_Gruppe2&loadfullgroup=1&fullgroups=Gruppe3`
+
+Durch diese Funktion werden nun auch alle Einträge der Gruppe 3 mit der Versionsnummer 0 ausgegeben.
+
+Die Antwort des Servers ist als JSON kodiert. Als Rootnode wird "OUTPUT" verwendet. Die Einträge sind dann als Array in diesem Knoten eingebunden.
+
+Die für die Datenbankabfrage erforderlichen Logindaten werden in einer seperaten Datei gespeichert. Auch hier ist die Vorliebe des Serveradmins gefragt. Standardmäßig befindet sie sich im Ordner /config/ als /access.txt. Das Verzeichnis config ist dabei besonders zu schützen.
 
 ## Beispiel Datenbankantwort
 
