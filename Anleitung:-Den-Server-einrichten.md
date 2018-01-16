@@ -30,7 +30,65 @@ Die Datenbank lässt sich am Einfachsten via phpmyadmin einrichten. Dabei handel
 
 In der Datenbank werden drei Tabellen benötigt. Diese heißen "equipment", "positionimage" und "tray". Wie diese aufgebaut sind ist in diesem Artikel beschrieben: [[Server Datenbank|Die-Server-Datenbank]]. 
 
-Zum schnellen Import sind die leeren Datenbanken im Ordner /server/tools im .sql Format hinterlegt. Diese Dateien können in phpmyadmin im Import Reiter geladen werden. Die benötigten Tabellen werden dann automatisch erstellt.
+Die Konstruktionsquerys für die Tabellen lauten
+
+**Tabelle equipment**
+```
+CREATE TABLE `equipment` (
+ `id` int(11) NOT NULL,
+ `categoryId` int(11) NOT NULL,
+ `positionID` int(11) NOT NULL,
+ `groupId` int(11) NOT NULL DEFAULT '0',
+ `name` text NOT NULL,
+ `setName` text NOT NULL,
+ `description` text NOT NULL,
+ `position` text NOT NULL,
+ `notes` text NOT NULL,
+ `keywords` text NOT NULL,
+ `version` int(11) NOT NULL,
+ PRIMARY KEY (`id`),
+ UNIQUE KEY `id` (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=latin1
+```
+
+**Tabelle tray**
+```
+CREATE TABLE `tray` (
+ `id` int(11) NOT NULL,
+ `groupId` int(11) NOT NULL,
+ `name` text NOT NULL,
+ `description` text NOT NULL,
+ `descriptionTwo` text NOT NULL,
+ `positions` text NOT NULL,
+ `version` int(11) NOT NULL,
+ PRIMARY KEY (`id`),
+ UNIQUE KEY `id` (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=latin1
+```
+
+**Tabelle positionimage**
+```
+CREATE TABLE `positionimage` (
+ `id` int(11) NOT NULL,
+ `path` text NOT NULL,
+ `categoryId` int(11) NOT NULL,
+ `groupId` int(11) NOT NULL,
+ `version` int(11) NOT NULL,
+ PRIMARY KEY (`id`),
+ UNIQUE KEY `id` (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=latin1
+```
+
+**Tabelle groupx**
+```
+CREATE TABLE `groupx` (
+ `id` int(11) NOT NULL,
+ `name` text COLLATE latin1_german1_ci NOT NULL,
+ `version` int(11) NOT NULL,
+ PRIMARY KEY (`id`),
+ UNIQUE KEY `id` (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_german1_ci
+```
 
 ## Die Datenbank füllen
 
