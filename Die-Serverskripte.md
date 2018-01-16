@@ -37,6 +37,10 @@ Die Antwort des Servers ist als JSON kodiert. Als Rootnode wird "OUTPUT" verwend
 
 Die für die Datenbankabfrage erforderlichen Logindaten werden in einer seperaten Datei gespeichert. Auch hier ist die Vorliebe des Serveradmins gefragt. Standardmäßig befindet sie sich im Ordner /config/ als /access.txt. Das Verzeichnis config ist dabei besonders zu schützen.
 
-## Beispiel Datenbankantwort
+### Beispiel Datenbankantwort
 
 ![](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/blob/dev/doc/screens/JSON%20Ausgabe%20Server.PNG)
+
+## Das Imageskript
+
+Hier muss noch was geschrieben werden.
