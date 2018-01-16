@@ -55,3 +55,13 @@ In dieser Tabelle werden Pfadangaben zu den Positionsbildern hinterlegt. Momenta
 * path - Der Ordnerpfad an dem das Bild hinterlegt ist
 * categoryID - Die ID des zugehörigen Gerätefaches
 * version - Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört
+
+## Die Group-Tabelle
+
+In dieser Tabelle werden die verfügbaren Gruppen gespeichert. Da der Tabellenname group durch MySQL reserveriert ist, wird stattdessen als Tabellenname "groupx" verwendet. 
+
+Im Vergleich zu den anderen Tabellen ist die Gruppentabelle sehr simpel aufgebaut.
+
+* id - enthält die eindeutige Kennung der Gruppe
+* name - enthält den Namen der Gruppe. Wird durch den Client bei der Kommunikation mit dem Server verwendet.
+* version - Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört 
