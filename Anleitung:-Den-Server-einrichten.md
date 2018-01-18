@@ -26,9 +26,15 @@ In der Datei access.txt werden nun die Zugangsdaten zur Datenbank eingetragen. D
 
 ## Die Datenbank einrichten
 
-Die Datenbank lässt sich am Einfachsten via phpmyadmin einrichten. Dabei handelt es sich um ein Webfrontend, welches ebenfalls durch die meisten Hoster bereitgestellt wird. Wie ihr dieses öffnet, erfahrt ihr von eurem Anbieter.
+### Automatische Installation
 
-In der Datenbank werden drei Tabellen benötigt. Diese heißen "equipment", "positionimage" und "tray". Wie diese aufgebaut sind ist in diesem Artikel beschrieben: [[Server Datenbank|Die-Server-Datenbank]]. 
+Am einfachsten lässt sich die Datenbank mit dem im git enthaltenen Installationsskript installieren. Um das Skript zu nutzen, muss dieses in den selben Ordner wie die restlichen Skripte kopiert werden. Zum Ausführen des Skriptes wird es einfach per Webbrowser aufgerufen. Nach dem die Installation abgeschlossen ist, empfiehlt es sich das Skript wieder vom Server zu löschen um ungewollte Manipulationen zu vermeiden.
+
+### Manuelle Installation
+
+Die manuelle Installation kann bspw. mittels phpmyadmin erfolgen. Dabei handelt es sich um ein Webfrontend, welches ebenfalls durch die meisten Hoster bereitgestellt wird. Wie ihr dieses öffnet, erfahrt ihr von eurem Anbieter.
+
+In der Datenbank werden vier Tabellen benötigt. Diese heißen "equipment", "positionimage", "tray" und "groupx". Wie diese aufgebaut sind ist in diesem Artikel beschrieben: [[Server Datenbank|Die-Server-Datenbank]]. 
 
 Die Konstruktionsquerys für die Tabellen lauten
 
