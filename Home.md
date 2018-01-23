@@ -10,6 +10,7 @@ Willkommen im Projektwiki. Hier werden hoffentlich alle Fragen beantwortet. Fall
 * [[Daten importieren|Anleitung:-Daten-importieren]]
 * [[Markierungsbereiche festlegen|Anleitung:-Die-Markierungspositionen-erstellen]]
 * [[Datenbank managen|Die-Datenbank-managen]]
+* [[Das Server Managment Tool|Der-ServerManager]]
 
 ### Entwickler-Themen
 * [[Aufbau der App|dev-app]]
