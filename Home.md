@@ -18,3 +18,4 @@ Willkommen im Projektwiki. Hier werden hoffentlich alle Fragen beantwortet. Fall
 * [[Serverskripte|Die-Serverskripte]]
 * [[Server Datenbank|Die-Server-Datenbank]]
 * [[MultiGroup Konzept|Konzept-zum-MultiGroup-Feature]]
+* [[Das ServerManager Skript|Das-ServerManager-Skript]]
