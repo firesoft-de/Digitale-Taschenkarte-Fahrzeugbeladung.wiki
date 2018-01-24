@@ -107,7 +107,7 @@ Wenn innerhalb der App in einem der Felder ein " verwendet werden soll, so muss 
 * Original \"" ersetzen mit \"
 * Original ;" ersetzen mit ;
 
-Neben diesem manuellen Weg besteht auch die Möglichkeit das mitgelieferte [Kommandozeilentool](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/blob/dev/DesktopConverter/DesktopConverter.exe) zu verwenden um die Umwandlung von Excel nach CSV etwas schneller durchzuführen.
+Neben diesem manuellen Weg besteht auch die Möglichkeit das mitgelieferte [Kommandozeilentool DesktopConverter](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/releases) zu verwenden um die Umwandlung von Excel nach CSV etwas schneller durchzuführen.
 
 Sobald das geschafft ist, wird die Datei wieder gespeichert. **Dabei ist es sehr wichtig, dass diese im UTF-8 Format gespeichert wird.** Dies kann über den "Speichern unter" Dialog im Feld "Codierung" eingestellt werden. 
 
