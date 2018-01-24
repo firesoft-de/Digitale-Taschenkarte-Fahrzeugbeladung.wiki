@@ -32,7 +32,7 @@ Durch das Skript werden verschiedene Ausgaben erzeugt.
 
 Parameter | Erläuterung
 ------------ | -------------
-CONFIRM_WORK_DONE | Arbeit beendet
+CONFIRM_WORK_DONE | Arbeit erfolgreich beendet
 CONFIRM_VERSION_UPDATE | Version erfolgreich aktualisiert
 CONFIRM_VERSION_UPDATE_WITH_OVERRIDE | Version erfolgreich zwangsweise aktualisiert
 
