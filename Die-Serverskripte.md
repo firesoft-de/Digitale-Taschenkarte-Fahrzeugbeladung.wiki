@@ -8,14 +8,15 @@ Das Skript ließt eine Textdatei mit der aktuellen Versionsnummer aus. Theoretis
 
 ### Das Datenbankskript
 
-Dieses Skript ist etwas aufwendiger gestaltet. 
+Dieses Skript ist etwas aufwendiger gestaltet. Als Eingabeparameter stehen folgende Variablen zur Verfügung:
 
-Als Eingabeparameter stehen folgende Variablen zur Verfügung
-* dbversion - nimmt die Datenbankversion des Clients entgegen
-* dbtable - erwartet die abzufragende Tabelle
-* groups - welche Gruppen durch den Server zurückgeliefert werden sollen
-* loadfullgroup - ein boolscher Wert
-* fullgroups
+Paramter | Erwarteter Typ | Erläuterung
+------------ |  ------------- | -------------
+dbversion | integer | Nimmt die Datenbankversion des Clients entgegen
+dbtable | string | erwartet die abzufragende Tabelle
+groups | string | die Gruppen für welche neue Einträge übermittelt werden sollen
+loadfullgroup | int| falls 1, werden die in fullgroups genannten Gruppen vollständig übertragen
+fullgroups| string | die vollständig zu übertragenden Gruppen
 
 Durch das Skript werden zwei voneinander unabhängige Funktionen zum Ausliefern der Datenbankeinträge bereitgestellt. Zunächst besteht die Möglichkeit nur die geänderten Datenbankeinträge zu bestimmten Gruppen abzurufen. Ein Beispielhafter Aufruf wäre dann:
 
