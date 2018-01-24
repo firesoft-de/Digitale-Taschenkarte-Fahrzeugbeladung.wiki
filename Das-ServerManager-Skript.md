@@ -56,4 +56,8 @@ ERROR_UNKNOWN_COMMAND | Dem eingegebenen Befehl konnte kein gültiger Befehlssat
 ERROR_INVALID_TABLE| Der eingegebenen Tabelle konnte keine gültige Tabelle zugeordnet werden
 ERROR_NO_VERSION | Es konnte keine passende Version gefunden
 
+### Einschränkungen
+
+Nicht detektiert werden SQL, Format und Codierungs-Fehler.
+
 ## Verwendung
