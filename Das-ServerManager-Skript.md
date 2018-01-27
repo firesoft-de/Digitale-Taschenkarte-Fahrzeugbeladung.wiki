@@ -33,7 +33,7 @@ Es existieren noch weitere Rückmeldungen, welche nachfolgend aufgeführt sind. 
 
 Parameter | Erläuterung
 ------------ | -------------
-CONFIRM_WORK_DONE | Arbeit erfolgreich beendet
+CONFIRM_WORK_DONE | Die Bearbeitung des gelieferten Datenpakets wurde abgeschlossen
 CONFIRM_VERSION_UPDATE | Version erfolgreich aktualisiert
 CONFIRM_VERSION_UPDATE_WITH_OVERRIDE | Version erfolgreich zwangsweise aktualisiert
 
