@@ -50,6 +50,7 @@ ERROR_INVALID_AUTH | Fehlerhafte Logindaten
 ERROR_MISSING_GROUP_PERMISSION | Fehlende Berechtigung für die gewünschten Gruppen
 ERROR_UNKNOWN_COMMAND | Dem eingegebenen Befehl konnte kein gültiger Befehlssatz zugeordnet werden
 ERROR_INVALID_TABLE| Der eingegebenen Tabelle konnte keine gültige Tabelle zugeordnet werden
+ERROR_DATA_FORMAT_INVALID| Datenformat ungültig
 ERROR_NO_DATA | Der Paramter data wurde nicht übergeben
 ERROR_NO_COMMAND | Der Paramter command wurde nicht übergeben
 ERROR_NO_TABLE | Der Paramter table wurde nicht übergeben
