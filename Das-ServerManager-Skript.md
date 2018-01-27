@@ -49,12 +49,15 @@ Parameter | Erläuterung
 ERROR_OUTDATED_VERSION | Die eingegebene Version ist kleiner als die Serverversion (kann mittels overrideversion umgangen werden)
 ERROR_INVALID_AUTH | Fehlerhafte Logindaten
 ERROR_MISSING_GROUP_PERMISSION | Fehlende Berechtigung für die gewünschten Gruppen
-ERROR_NO_DATA | Es konnten keine Daten gefunden werden
-ERROR_NO_COMMAND | Es konnte kein Befehl gefunden werden
-ERROR_NO_TABLE | Es konnte keine Tabelle gefunden werden
 ERROR_UNKNOWN_COMMAND | Dem eingegebenen Befehl konnte kein gültiger Befehlssatz zugeordnet werden
 ERROR_INVALID_TABLE| Der eingegebenen Tabelle konnte keine gültige Tabelle zugeordnet werden
+ERROR_NO_DATA | Der Paramter data wurde nicht übergeben
+ERROR_NO_COMMAND | Der Paramter command wurde nicht übergeben
+ERROR_NO_TABLE | Der Paramter table wurde nicht übergeben
 ERROR_NO_VERSION | Es konnte keine passende Version gefunden
+ERROR_NO_USER | Der Paramter user wurde nicht übergeben
+ERROR_NO_PASS | Der Paramter pass wurde nicht übergeben
+ERROR_NO_GROUP | Der Paramter group wurde nicht übergeben
 
 ### Einschränkungen
 
