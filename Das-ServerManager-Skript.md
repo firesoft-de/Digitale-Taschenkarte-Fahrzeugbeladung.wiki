@@ -19,9 +19,8 @@ overrideversion | int | Wenn 1 mitgegeben wird, wird die Serverversion immer üb
 
 Parameter | Erläuterung
 ------------ | -------------
-insert | Äquivalent zu SQL Befehl INSERT
+insert | Einträge in die Datenbank spielen
 delete | Momentan nicht implementiert
-update | Äquivalent zu SQL Befehl UPDATE
 version | Setzt die Datenbankversion
 
 ### Meldungen
@@ -64,3 +63,5 @@ ERROR_NO_GROUP | Der Paramter group wurde nicht übergeben
 Nicht detektiert werden SQL, Format und Codierungs-Fehler.
 
 ## Verwendung
+
+Zuerst alle Einträge per insert, Rückmeldung welche Einträge bereits vorhanden, diese dann per 
