@@ -25,7 +25,9 @@ version | Setzt die Datenbankversion
 
 ### Meldungen
 
-Durch das Skript werden verschiedene Ausgaben erzeugt.
+Falls von seiten des Skriptes alles glatt gelaufen ist, wird es für jedenen eingegebenen Eintrag eine einzeilige Rückmeldung abgegeben. Diese hat die Form `ID 0 - SUCCESS`. Für den Fall, dass ein SQL Fehler aufgetreten ist, der die Bearbeitung der restlichen Einträge nicht behindert, wird die Ausgabe so aussehen: `ID 0 - SQL_ERROR`
+
+Es existieren noch weitere Rückmeldungen, welche nachfolgend aufgeführt sind. Zu beachten ist, dass das Skript nach der Ausgabe einer der folgenden Meldungen mit dem `die` Befehl beendet wird.
 
 #### Meldungen
 
@@ -58,6 +60,7 @@ ERROR_NO_VERSION | Es konnte keine passende Version gefunden
 ERROR_NO_USER | Der Paramter user wurde nicht übergeben
 ERROR_NO_PASS | Der Paramter pass wurde nicht übergeben
 ERROR_NO_GROUP | Der Paramter group wurde nicht übergeben
+SQL_ERROR| Bei der Bearbeitung des Querys in der Datenbank ist ein Fehler aufgetreten.
 
 ### Einschränkungen
 
