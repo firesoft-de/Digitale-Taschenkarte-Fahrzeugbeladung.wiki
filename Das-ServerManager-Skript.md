@@ -9,7 +9,6 @@ Parameter | Datentyp | Erläuterung
 user | string | Benutzername
 pass | string | Benutzerpasswort in gehashter Form (bspw. SHA256 oder SHA512)
 command | string | Der zu verwendente Datenbankbefehl
-group | string | Die Gruppe/n welche nachfolgend bearbeitet werden sollen
 table | string | Die Tabelle welche bearbeitet werden soll
 data | string | Die Daten als JSON codiert
 newversion | int | Version die auf den Server geschrieben werden soll
