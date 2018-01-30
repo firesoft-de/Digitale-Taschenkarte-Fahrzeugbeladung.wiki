@@ -50,6 +50,7 @@ Parameter | Erläuterung
 ERROR_OUTDATED_VERSION | Die eingegebene Version ist kleiner als die Serverversion (kann mittels overrideversion umgangen werden)
 ERROR_INVALID_AUTH | Fehlerhafte Logindaten
 ERROR_MISSING_GROUP_PERMISSION | Fehlende Berechtigung für die gewünschten Gruppen
+ERROR_MISSING_TABLE_PERMISSION | Fehlende Berechtigung für die gewünschte Tabelle
 ERROR_UNKNOWN_COMMAND | Dem eingegebenen Befehl konnte kein gültiger Befehlssatz zugeordnet werden
 ERROR_INVALID_TABLE| Der eingegebenen Tabelle konnte keine gültige Tabelle zugeordnet werden
 ERROR_DATA_FORMAT_INVALID| Datenformat ungültig
@@ -61,6 +62,14 @@ ERROR_NO_USER | Der Paramter user wurde nicht übergeben
 ERROR_NO_PASS | Der Paramter pass wurde nicht übergeben
 ERROR_NO_GROUP | Der Paramter group wurde nicht übergeben
 SQL_ERROR| Bei der Bearbeitung des Querys in der Datenbank ist ein Fehler aufgetreten.
+
+### environment.xml
+
+Innerhalb des ServerManagers werden die Fehlermeldung mithilfe der environment.xml in Textmeldungen übersetzt. Dies bietet größere Flexibilität im Hinblick auf zukünftige Fehlermeldungen. 
+
+In dieser Datei sind noch weitere mit "INTERNAL" beginnende Meldungen enthalten. Diese behandeln Fehlermeldungen innerhalb des Programms.
+
+Außerdem wird die Reihenfolge der Tabellenspalten auf dem Server in der Datei hinterlegt.
 
 ### Einschränkungen
 
