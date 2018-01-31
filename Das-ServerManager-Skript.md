@@ -1,4 +1,4 @@
-Das Managmentskript bildet eine Schnittstelle zum automatisierten Einspielen von Daten auf den Server.
+Das Managmentskript bildet eine API zum automatisierten Einspielen von Daten auf den Server.
 
 ## Ein- und Ausgaben des Skriptes
 
@@ -76,4 +76,4 @@ Nicht detektiert werden SQL, Format und Codierungs-Fehler.
 
 ## Verwendung
 
-Zuerst alle Einträge per insert, Rückmeldung welche Einträge bereits vorhanden, diese dann per 
+Zur Verwendung des Skriptes werden alle Paramter per POST übergeben. Das Skript wird dann entweder eine Fehlermeldung zurückgeben oder für jeden Eintrag eine Erfolgs- oder Fehlermeldung ausgeben.
