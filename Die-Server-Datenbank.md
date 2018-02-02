@@ -11,27 +11,30 @@ Die leeren Datenbanken sind im .sql Format im Ordner server/tools in diesem Repo
 
 ## Die Equipment-Tabelle
 
-Die Tabelle besteht aus folgenden Spalten
-* id -  Die eindeutige Kennung des Gegenstandes.
-* categoryID - In diesem Feld wird die ID des Gerätefachs hinterlegt, welchem der Gegenstand unterstellt ist.
-* positionID - Die PositionsID enthält eine Kennung welche zur Identifikation des Markierungsbereiches in der Detailansicht verwendet wird. Die zugehörigen Einträge sind im Trayeintrag hinterlegt.
-* name - Der Name des Gegenstandes
-* setName - Der Name des Ausstattungssatzes (Eintrag optional)
-* description - Eine Beschreibung zum Gegenstand (Eintrag optional)
-* position - Eine Beschreibung zur Position des Gegenstandes in Textform
-* notes - Anmerkungen zum Gegenstandes bspw. Benutzungshinweise, Vorsichtsmaßnahmen etc. (Eintrag optional)
-* keywords - Stichwörter welche in der Appinternen Suche verwendet werden.
-* version - Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört
+Feld | Datentyp | Beschreibung 
+------------ |  ------------- | -------------
+id | integer | Eindeutige Kennung des Nutzers
+categoryID | integer | In diesem Feld wird die ID des Gerätefachs hinterlegt, welchem der Gegenstand unterstellt ist.
+positionID | integer | Die PositionsID enthält eine Kennung welche zur Identifikation des Markierungsbereiches in der Detailansicht verwendet wird. Die zugehörigen Einträge sind im Trayeintrag hinterlegt.
+name | string | Der Name des Gegenstandes
+setName | string | Der Name des Ausstattungssatzes (Eintrag optional)
+description | string | Eine Beschreibung zum Gegenstand (Eintrag optional)
+position | string| Eine Beschreibung zur Position des Gegenstandes in Textform
+notes | string| Anmerkungen zum Gegenstandes bspw. Benutzungshinweise, Vorsichtsmaßnahmen etc. (Eintrag optional)
+keywords | string| Stichwörter welche in der Appinternen Suche verwendet werden
+version | integer | Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört 
 
 
 ## Die Tray-Tabelle
 
-* id - Die eindeutige Kennung des Gerätefachs
-* name - Der Name des Gerätefachs
-* description - Eine Beschreibung zum Gegenstand
-* descriptionTwo - **Dieser Eintrag wird momentan nicht verwendet!**
-* positions - Die verfügbaren Markierungspositionen 
-* version - Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört
+Feld | Datentyp | Beschreibung 
+------------ |  ------------- | -------------
+id | integer | Eindeutige Kennung des Nutzers
+name | string | Der Name des Gerätefachs
+description | string | Eine Beschreibung zum Gerätefach
+descriptionTwo | string | **Dieser Eintrag wird momentan nicht verwendet!**
+positions | string| Die verfügbaren Markierungspositionen 
+version | integer | Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört 
 
 Die Markierungspositionen werden nach folgendem Muster angelegt:
 `0:27-269-188-415`
@@ -51,10 +54,12 @@ Genauere Informationen zur Erstellung der Positionen gibt es hier:
 
 In dieser Tabelle werden Pfadangaben zu den Positionsbildern hinterlegt. Momentan ist vorgesehen die Bilder als .jpg zu hinterlegen. **Es muss zu jedem Element der Tray Tabelle ein passendes Element in der PositionImage Tabelle existieren!** Ein Bild muss aber nicht zwangsläufig hinterlegt werden (siehe Artikel [Die Datenbank managen](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/wiki/Die-Datenbank-managen#eintr%C3%A4ge-ohne-position-und-trays-ohne-positionsbild-definieren))
 
-* id - ist zum einen die Kennung des Eintrags und zum anderen der Dateiname des Bildes
-* path - Der Ordnerpfad an dem das Bild hinterlegt ist
-* categoryID - Die ID des zugehörigen Gerätefaches
-* version - Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört
+Feld | Datentyp | Beschreibung 
+------------ |  ------------- | -------------
+id | integer | Eindeutige Kennung des Nutzers
+path | string | Der Ordnerpfad an dem das Bild hinterlegt ist
+categoryID | integer | Die ID des zugehörigen Gerätefaches
+version | integer | Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört 
 
 ## Die Group-Tabelle
 
@@ -62,6 +67,20 @@ In dieser Tabelle werden die verfügbaren Gruppen gespeichert. Da der Tabellenna
 
 Im Vergleich zu den anderen Tabellen ist die Gruppentabelle sehr simpel aufgebaut.
 
-* id - enthält die eindeutige Kennung der Gruppe
-* name - enthält den Namen der Gruppe. Wird durch den Client bei der Kommunikation mit dem Server verwendet.
-* version - Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört 
+Feld | Datentyp | Beschreibung 
+------------ |  ------------- | -------------
+id | integer | Eindeutige Kennung des Nutzers
+name | string | Namen der Gruppe. Wird durch den Client bei der Kommunikation mit dem Server verwendet.
+version | integer | Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört 
+
+## Die User-Tabelle
+
+Die User-Tabelle enthält Benutzerdaten für die Verwendung der Daten-API. Momentan wird sie damit vor allem bei der Verwendung des ServerManagers benötigt.
+
+Feld | Datentyp | Beschreibung 
+------------ |  ------------- | -------------
+id | integer | Eindeutige Kennung des Nutzers
+name | string | Der Name des Benutzers. Dieser wird beim Einloggen verwendet.
+groups | string | Gruppen welche der Nutzer bearbeiten darf. Es werden die Gruppennamen mit dem Muster `gruppenname1_gruppenname2_gruppenname3` verwendet. Wenn der Benutzer Rechte für alle Gruppen erhalten soll, kann der Schlüssel `all` verwendet werden.
+tables| string | falls 1, werden die in fullgroups genannten Gruppen vollständig übertragen
+pass| string | Passwort des Nutzers. Durch den ServerManager werden eingegebene Passwörter standardmäßig mit einem SHA256 gehasht.
