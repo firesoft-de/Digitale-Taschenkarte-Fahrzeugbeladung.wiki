@@ -28,73 +28,11 @@ In der Datei access.txt werden nun die Zugangsdaten zur Datenbank eingetragen. D
 
 ### Automatische Installation
 
-Am einfachsten lässt sich die Datenbank mit dem im git enthaltenen Installationsskript installieren. Um das Skript zu nutzen, muss dieses in den selben Ordner wie die restlichen Skripte kopiert werden. Zum Ausführen des Skriptes wird es einfach per Webbrowser aufgerufen. Nach dem die Installation abgeschlossen ist, empfiehlt es sich das Skript wieder vom Server zu löschen um ungewollte Manipulationen zu vermeiden.
+Am einfachsten lässt sich die Datenbank mit dem im git enthaltenen [Installationsskript](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/tree/dev/server/installation) installieren. Um das Skript zu nutzen, muss dieses in den selben Ordner wie die restlichen Skripte kopiert werden. Zum Ausführen des Skriptes wird es einfach per Webbrowser aufgerufen. Nach dem die Installation abgeschlossen ist, empfiehlt es sich das Skript wieder vom Server zu löschen um ungewollte Manipulationen zu vermeiden.
 
 ### Manuelle Installation
 
-Die manuelle Installation kann bspw. mittels phpmyadmin erfolgen. Dabei handelt es sich um ein Webfrontend, welches ebenfalls durch die meisten Hoster bereitgestellt wird. Wie ihr dieses öffnet, erfahrt ihr von eurem Anbieter.
-
-In der Datenbank werden vier Tabellen benötigt. Diese heißen "equipment", "positionimage", "tray" und "groupx". Wie diese aufgebaut sind ist in diesem Artikel beschrieben: [[Server Datenbank|Die-Server-Datenbank]]. 
-
-Die Konstruktionsquerys für die Tabellen lauten
-
-**Tabelle equipment**
-```
-CREATE TABLE `equipment` (
- `id` int(11) NOT NULL,
- `categoryId` int(11) NOT NULL,
- `positionID` int(11) NOT NULL,
- `groupId` int(11) NOT NULL DEFAULT '0',
- `name` text NOT NULL,
- `setName` text NOT NULL,
- `description` text NOT NULL,
- `position` text NOT NULL,
- `notes` text NOT NULL,
- `keywords` text NOT NULL,
- `version` int(11) NOT NULL,
- PRIMARY KEY (`id`),
- UNIQUE KEY `id` (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=latin1
-```
-
-**Tabelle tray**
-```
-CREATE TABLE `tray` (
- `id` int(11) NOT NULL,
- `groupId` int(11) NOT NULL,
- `name` text NOT NULL,
- `description` text NOT NULL,
- `descriptionTwo` text NOT NULL,
- `positions` text NOT NULL,
- `version` int(11) NOT NULL,
- PRIMARY KEY (`id`),
- UNIQUE KEY `id` (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=latin1
-```
-
-**Tabelle positionimage**
-```
-CREATE TABLE `positionimage` (
- `id` int(11) NOT NULL,
- `path` text NOT NULL,
- `categoryId` int(11) NOT NULL,
- `groupId` int(11) NOT NULL,
- `version` int(11) NOT NULL,
- PRIMARY KEY (`id`),
- UNIQUE KEY `id` (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=latin1
-```
-
-**Tabelle groupx**
-```
-CREATE TABLE `groupx` (
- `id` int(11) NOT NULL,
- `name` text COLLATE latin1_german1_ci NOT NULL,
- `version` int(11) NOT NULL,
- PRIMARY KEY (`id`),
- UNIQUE KEY `id` (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_german1_ci
-```
+Zur manuellen Installation können die Tabellenkonstruktionsbefehle aus dem Installationsskript entnommen werden.
 
 ## Die Datenbank füllen
 
@@ -124,3 +62,5 @@ Die Servereinrichtung ist damit abgeschlossen. Als Server-URL innerhalb der App 
 Zwar werden keine sensiblen Daten zwischen Server und Client ausgetauscht, es ist aber dennoch sinnvoll eine gesicherte Verbindung mittels HTTPS einzurichten, zumal in fast allen modernen Hostingpaketen ein SSL Zertifiakt enthalten ist. Wie die Einrichtung geht, erklärt euch euer Anbieter.
 
 Innerhalb der App müsst ihr statt http://example.com/skriptordner ein https:// voranstellen. Die App wird dann versuchen eine sichere Verbindung herzustellen und falls dies nicht möglich ist, als Rückfallebene eine normale HTTP-Verbindung aufbauen.
+
+**Anmerkung: Da teilweise Probleme beim Nachverfolgen des Zertifikatpfades durch Android aufgetreten sind, ist momentan (Stand 08.02.2018) die Nutzung von https:// in der App deaktiviert!**
