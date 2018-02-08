@@ -81,6 +81,6 @@ Feld | Datentyp | Beschreibung
 ------------ |  ------------- | -------------
 id | integer | Eindeutige Kennung des Nutzers
 name | string | Der Name des Benutzers. Dieser wird beim Einloggen verwendet.
-groups | string | Gruppen welche der Nutzer bearbeiten darf. Es werden die Gruppennamen mit dem Muster `gruppenname1_gruppenname2_gruppenname3` verwendet. Wenn der Benutzer Rechte für alle Gruppen erhalten soll, kann der Schlüssel `all` verwendet werden.
-tables| string | falls 1, werden die in fullgroups genannten Gruppen vollständig übertragen
+groups | string | Gruppen welche der Nutzer bearbeiten darf. Es werden die Gruppennamen mit dem Muster `gruppenname1_gruppenname2_gruppenname3` verwendet (Trennzeichen "_"). Es kann auch die Gruppenid verwendet werden (`0_1_2_3`). Wenn der Benutzer Rechte für alle Gruppen erhalten soll, kann der Schlüssel `all` verwendet werden.
+tables| string | Tabellen welche der Nutzer bearbeiten darf. Es werden die Tabellennamen mit dem Muster `tray_equipment_userx_groupx_positionimage` verwendet (Trennzeichen "_"). Wenn der Benutzer Rechte für alle Tabellen erhalten soll, kann der Schlüssel `all` verwendet werden.
 pass| string | Passwort des Nutzers. Durch den ServerManager werden eingegebene Passwörter standardmäßig mit einem SHA256 gehasht.
