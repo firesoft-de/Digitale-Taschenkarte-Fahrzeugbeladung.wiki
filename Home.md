@@ -1,6 +1,11 @@
 <img src="https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/blob/master/doc/symbol/Funktionsgrafik.png" width="500">
 
-Willkommen im Projektwiki. Hier werden hoffentlich alle Fragen beantwortet. Falls dennoch welche offen bleiben sollten, kannst du dich mittels Fehlermeldung melden. Dann werde ich hoffentlich antworten :)
+Willkommen im Projektwiki. Hier werden (hoffentlich) alle Fragen beantwortet. Falls dennoch welche offen bleiben sollten, kannst du dich mittels Fehlerbericht melden. Dann werde ich nach Möglichkeiut antworten :)
+
+Eine Schritt für Schritt Erklärung wie ihr euren eigenen Server einrichtet um die App zu nutzen gibt es hier:
+[[Den Server einrichten|Anleitung:-Den-Server-einrichten]]
+
+## Themenübersicht
 
 ### Nutzer-Themen
 * [[Die App nutzen|Anleitung:-Die App-nutzen]]
