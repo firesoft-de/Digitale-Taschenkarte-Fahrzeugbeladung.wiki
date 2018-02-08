@@ -36,7 +36,7 @@ Zur manuellen Installation können die Tabellenkonstruktionsbefehle aus dem Inst
 
 ## Die Datenbank füllen
 
-Um der Datenbank Leben einzuhauchen, werden Daten über die Gerätefächer, die Bilder und die Ausrüstungsgegenstände benötigt. Das Anlegen der Daten geht am Leichtesten mittels Excel (oder dem Tabellenprogramm deines Vertrauens). Auch hierfür ist eine Vorlage im Ordner /server/tools zu finden. Die Spalten sollten recht selbsterklärend sein. Ansonsten gibt es [[hier|Die-Server-Datenbank]] nochmal eine ausführlichere Beschreibung.
+Um der Datenbank Leben einzuhauchen, werden Daten über die Gerätefächer, die Bilder und die Ausrüstungsgegenstände benötigt. Das Anlegen der Daten geht am Leichtesten mittels Excel (oder dem Tabellenprogramm deines Vertrauens). Auch hierfür ist eine Vorlage im Ordner /server/tools zu finden. Die Spalten sollten in Kombination mit den Beispieldaten recht selbsterklärend sein. Ansonsten gibt es [[hier|Die-Server-Datenbank]] nochmal eine ausführlichere Beschreibung.
 
 Der einfachste Weg die Daten auf den Server zu bringen ist mittels des [[ServerManager|Der-ServerManager]].
 
