@@ -30,6 +30,8 @@ In der Datei access.txt werden nun die Zugangsdaten zur Datenbank eingetragen. D
 
 Am einfachsten lässt sich die Datenbank mit dem im git enthaltenen [Installationsskript](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/tree/dev/server/installation) installieren. Um das Skript zu nutzen, muss dieses in den selben Ordner wie die restlichen Skripte kopiert werden. Zum Ausführen des Skriptes wird es einfach per Webbrowser aufgerufen. Nach dem die Installation abgeschlossen ist, empfiehlt es sich das Skript wieder vom Server zu löschen um ungewollte Manipulationen zu vermeiden.
 
+**ACHTUNG: Das Installationsskript legt automatisch einen Administrator Account für den Zugriff über den ServerManager an. Es ist dringend zu empfehlen den Nutzernamen und das Passwort zu ändern!**
+
 ### Manuelle Installation
 
 Zur manuellen Installation können die Tabellenkonstruktionsbefehle aus dem Installationsskript entnommen werden.
@@ -38,7 +40,9 @@ Zur manuellen Installation können die Tabellenkonstruktionsbefehle aus dem Inst
 
 Um der Datenbank Leben einzuhauchen, werden Daten über die Gerätefächer, die Bilder und die Ausrüstungsgegenstände benötigt. Das Anlegen der Daten geht am Leichtesten mittels Excel (oder dem Tabellenprogramm deines Vertrauens). Auch hierfür ist eine Vorlage im Ordner /server/tools zu finden. Die Spalten sollten in Kombination mit den Beispieldaten recht selbsterklärend sein. Ansonsten gibt es [[hier|Die-Server-Datenbank]] nochmal eine ausführlichere Beschreibung.
 
-Der einfachste Weg die Daten auf den Server zu bringen ist mittels des [[ServerManager|Der-ServerManager]].
+Der einfachste Weg die Daten auf den Server zu bringen ist mittels des [[ServerManager|Der-ServerManager]]. Die Zugangsdaten für den durch das Installationsskript erstellten Account lauten:
+
+`Nutzername: admin Kennwort: default`
 
 Ansonsten stehen noch zwei weitere Wege zur Verfügung, welche nachfolgend beschrieben werden.
 
