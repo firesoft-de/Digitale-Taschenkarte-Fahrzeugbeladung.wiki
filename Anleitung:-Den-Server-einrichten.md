@@ -38,6 +38,10 @@ Zur manuellen Installation können die Tabellenkonstruktionsbefehle aus dem Inst
 
 Um der Datenbank Leben einzuhauchen, werden Daten über die Gerätefächer, die Bilder und die Ausrüstungsgegenstände benötigt. Das Anlegen der Daten geht am Leichtesten mittels Excel (oder dem Tabellenprogramm deines Vertrauens). Auch hierfür ist eine Vorlage im Ordner /server/tools zu finden. Die Spalten sollten recht selbsterklärend sein. Ansonsten gibt es [[hier|Die-Server-Datenbank]] nochmal eine ausführlichere Beschreibung.
 
+Der einfachste Weg die Daten auf den Server zu bringen ist mittels des [[ServerManager|Der-ServerManager]].
+
+Ansonsten stehen noch zwei weitere Wege zur Verfügung, welche nachfolgend beschrieben werden.
+
 Um die Daten von Excel in die SQL Datenbank zu bringen, wird über "Speicher unter" die Exceltabelle als "csv (Trennzeichen-getrennt)" exportiert.
 
 Wenn innerhalb der App in einem der Felder ein " verwendet werden soll, so muss dieses in Excel mittels \ (also zusammengefasst \") escaped werden. Es wird ansonsten Appintern als Steuerzeichen interpretiert. Excel stellt sich allerdings etwas ungeschickt beim Speichern dieser Zeichen in CSV Dateien an. Daher muss die Datei nochmal per Editor geöffnet werden und mittels STRG+H die folgenden Pattern durchgespielt werden:
@@ -45,9 +49,9 @@ Wenn innerhalb der App in einem der Felder ein " verwendet werden soll, so muss 
 * Original \"" ersetzen mit \"
 * Original ;" ersetzen mit ;
 
-Neben diesem manuellen Weg besteht auch die Möglichkeit das mitgelieferte [Kommandozeilentool DesktopConverter](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/releases) zu verwenden um die Umwandlung von Excel nach CSV etwas schneller durchzuführen.
-
 Sobald das geschafft ist, wird die Datei wieder gespeichert. **Dabei ist es sehr wichtig, dass diese im UTF-8 Format gespeichert wird.** Dies kann über den "Speichern unter" Dialog im Feld "Codierung" eingestellt werden. 
+
+Neben diesem manuellen Weg besteht auch die Möglichkeit das mitgelieferte [Kommandozeilentool DesktopConverter](https://github.com/firesoft-de/Digitale-Taschenkarte-Fahrzeugbeladung/releases) zu verwenden um die Umwandlung von Excel nach CSV etwas schneller durchzuführen.
 
 Die so erstellt Datei (falls der DesktopConverter verwendet wurde, Dateityp 1) kann dann in der entsprechenden Tabelle der SQL Datenbank mittels des Reiters "Importieren" geladen werden. Die Datei wird mittels "Durchsuchen" Button ausgewählt. Habt ihr in eurer Exceltabelle die oberste Zeile (die Spaltenbezeichnungen) mitexportiert, so müsst ihr bei "Teilweise Import" eine 1 einstellen. Als Format wird "CSV mit LOAD DATA" eingestellt und nun müssen noch die beiden darunterliegenden Textfeldern "Spalten eingeschlossen von:" und "Spalten escaped mit:" überschrieben werden. Dieses Felder müssen leer sein. Abschließend wird mit OK bestätigt und nun sollte das Frontend die Daten importieren. Falls euch nur grüne Flächen angezeigt werden ist alles ok. Falls eine rote Fläche auftaucht ist wahrscheinlich etwas schiefgelaufen.
 
