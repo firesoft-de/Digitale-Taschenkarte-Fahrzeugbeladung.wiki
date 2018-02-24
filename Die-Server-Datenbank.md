@@ -20,6 +20,7 @@ name | string | Der Name des Gegenstandes
 setName | string | Der Name des Ausstattungssatzes (Eintrag optional)
 description | string | Eine Beschreibung zum Gegenstand (Eintrag optional)
 position | string| Eine Beschreibung zur Position des Gegenstandes in Textform
+count | integer| Anzahl wie oft der Gegenstand vorhanden ist
 notes | string| Anmerkungen zum Gegenstandes bspw. Benutzungshinweise, Vorsichtsmaßnahmen etc. (Eintrag optional)
 keywords | string| Stichwörter welche in der Appinternen Suche verwendet werden
 version | integer | Diese Spalte kennzeichnet zu welcher Datenbankversion der Eintrag gehört 
