@@ -60,6 +60,8 @@ ERROR_NO_VERSION | Es konnte keine passende Version gefunden
 ERROR_NO_USER | Der Paramter user wurde nicht übergeben
 ERROR_NO_PASS | Der Paramter pass wurde nicht übergeben
 ERROR_NO_GROUP | Der Paramter group wurde nicht übergeben
+ERROR_TOO_MANY_ATTEMPTS | Es wurden zu viele Loginversuche mit einer fehlerhaften Nutzer-Passwort-Kombination durchgeführt. Der betreffende Nutzer wurde gesperrt.
+ERROR_USER_DISABLED | Der Nutzer ist deaktiviert
 SQL_ERROR| Bei der Bearbeitung des Querys in der Datenbank ist ein Fehler aufgetreten.
 
 ### environment.xml
@@ -77,3 +79,9 @@ Nicht detektiert werden SQL, Format und Codierungs-Fehler.
 ## Verwendung
 
 Zur Verwendung des Skriptes werden alle Paramter per POST übergeben. Das Skript wird dann entweder eine Fehlermeldung zurückgeben oder für jeden Eintrag eine Erfolgs- oder Fehlermeldung ausgeben.
+
+## Sicherheit
+
+Das Skript ist mit mehreren Sicherheitsmechanismen ausgestattet um den Zugriff von nicht authorisierten Dritten zu verhindern. Primär ist dies die Nutzer-Passwort-Kombination als Zugangsberechtigung zu nennen.
+
+Bei Loginversuchen mit einer fehlerhaften Kombination aus Passwort und Nutzername wird zum einen ein Eintrag in das Logfile erstellt. Außerdem wird für jeden Nutzereintrag ein Zähler geführt, der die Anzahl der gescheiterten Loginversuche seit dem letzten erfolgreichen Login festhält. Wird dieser Zähler größer oder gleich 5 (Standardeinstellung, kann in DBManagment.php geändert werden) wird der angegebene Nutzeraccount automatisch deaktiviert. Er kann dann entweder von einem Administrator über den ServerManager entsperrt werden oder es kann direkt in der Datenbank der Wert für die Spalte "active" auf 1 gesetzt werden.
